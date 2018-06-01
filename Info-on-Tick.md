@@ -1,10 +1,3 @@
-# Ticker Tape
-
-> *noun*  
-> - a paper strip on which messages are recorded in a telegraphic tape machine
-> - a device that shows stock symbols and numbers to convey information about trade
-
-
 ### Sample
 
 A sample `tick` object in JSON
